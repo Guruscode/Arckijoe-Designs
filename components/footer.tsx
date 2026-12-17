@@ -1,4 +1,5 @@
 import Link from 'next/link'
+import Image from 'next/image'
 import { Mail, Phone, MapPin } from 'lucide-react'
 
 export default function Footer() {
@@ -11,9 +12,13 @@ export default function Footer() {
           {/* Company Info */}
           <div>
             <div className="flex items-center gap-2">
-              <div className="flex h-10 w-10 items-center justify-center rounded-lg bg-accent text-primary">
-                <span className="text-sm font-bold">AD</span>
-              </div>
+              <Image
+                src="/logo-icon.png"
+                alt="Arcki Joe logo"
+                width={1276}
+                height={952}
+                className="h-10 w-auto"
+              />
               <span className="font-bold">Arckijoe Designs</span>
             </div>
             <p className="mt-3 text-sm opacity-90">

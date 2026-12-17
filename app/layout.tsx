@@ -13,9 +13,9 @@ export const metadata: Metadata = {
   description: 'Designing spaces that inspire, perform, and stand the test of time. Expert architectural design and premium building materials for your projects.',
   generator: 'v0.app',
   icons: {
-    icon: '/logo.JPG',
-    shortcut: '/logo.JPG',
-    apple: '/logo.JPG',
+    icon: '/IMG_3133.PNG',
+    shortcut: '/IMG_3133.PNG',
+    apple: '/IMG_3133.PNG',
   },
 }
 

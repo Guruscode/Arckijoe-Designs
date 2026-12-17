@@ -22,20 +22,15 @@ export default function Header() {
     <header className="sticky top-0 z-50 w-full border-b border-border bg-background">
       <nav className="mx-auto flex max-w-7xl items-center justify-between px-4 py-4 sm:px-6 lg:px-8">
         {/* Logo */}
-        <Link href="/" className="flex items-center gap-2">
-          <div className="relative h-10 w-10 overflow-hidden rounded-lg border border-border bg-white">
-            <Image
-              src="/logo.JPG"
-              alt="Arckijoe Designs logo"
-              fill
-              sizes="40px"
-              className="object-cover"
-              priority
-            />
-          </div>
-          <span className="hidden text-xl font-bold text-primary sm:inline">
-            Arckijoe Designs
-          </span>
+        <Link href="/" className="flex items-center" aria-label="Arcki Joe Designs & Construction - Home">
+          <Image
+            src="/logo-full.png"
+            alt="Arcki Joe Designs & Construction logo"
+            width={828}
+            height={168}
+            className="h-9 w-auto sm:h-10"
+            priority
+          />
         </Link>
 
         {/* Desktop Navigation */}
